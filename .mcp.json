@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reddit-mcp-buddy": {
+      "command": "node",
+      "args": ["dist/cli.js"]
+    }
+  }
+}
